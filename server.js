@@ -7,7 +7,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/saude', (req, res) => {
-    res.send('ok');
+    res.send('Ok');
 });
 
 app.listen(PORTA, () => {
