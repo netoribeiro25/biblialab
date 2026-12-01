@@ -1,0 +1,21 @@
+{
+  "name": "biblialab",
+  "version": "1.0.0",
+  "description": "Plataforma web para estudo bíblico e organização de pesquisas teológicas.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/netoribeiro25/biblialab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/netoribeiro25/biblialab/issues"
+  },
+  "homepage": "https://github.com/netoribeiro25/biblialab#readme"
+}
