@@ -10,3 +10,7 @@ app.get('/saude', (req, res) => {
     res.send('ok');
 });
 
+app.listen(PORTA, () => {
+    console.log(`Servidor rodando em http://localhost:${PORTA}`);
+});
+
