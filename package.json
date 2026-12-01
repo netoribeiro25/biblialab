@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/netoribeiro25/biblialab/issues"
   },
-  "homepage": "https://github.com/netoribeiro25/biblialab#readme"
+  "homepage": "https://github.com/netoribeiro25/biblialab#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
