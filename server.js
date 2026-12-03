@@ -1,16 +1,11 @@
 const express = require('express');
+const rotas = require('./src/routes');
+
 const app = express();
 const PORTA = 3000;
 
-app.get('/', (req, res) => {
-    res.send('Olá, BibliaLab!');
-});
-
-app.get('/saude', (req, res) => {
-    res.send('Ok');
-});
+app.use(rotas);
 
 app.listen(PORTA, () => {
     console.log(`Servidor rodando em http://localhost:${PORTA}`);
 });
-
